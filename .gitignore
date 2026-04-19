@@ -1,0 +1,12 @@
+# Ignore Python temporary files
+__pycache__/
+*.pyc
+
+# Ignore the "weights" folder (it's too big for GitHub)
+weights/
+
+# Ignore your data files (usually too big/private)
+*.csv
+
+# Ignore OS-specific files
+.DS_Store
