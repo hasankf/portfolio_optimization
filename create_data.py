@@ -10,7 +10,7 @@ all_data = []
 for ticker in tickers:
     print(f"Downloading {ticker}...")
     
-    df = yf.Ticker(ticker).history(start="2015-01-01", end="2023-01-01")
+    df = yf.Ticker(ticker).history(start="2010-01-01")
     
     df = df[["Close"]]  # keep only close price
     df.rename(columns={"Close": ticker}, inplace=True)

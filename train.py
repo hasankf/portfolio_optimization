@@ -197,7 +197,7 @@ def sharpe_loss(portfolio_returns: torch.Tensor,weights: torch.Tensor, eps: floa
     std_ret = portfolio_returns.std(unbiased=False).clamp_min(eps)
     sharpe = (mean_ret / std_ret)
 
-    penalty_weight = 0.1
+    penalty_weight = 1.0
     concentration_penalty = (weights ** 2).sum(dim=-1).mean()
 
     return -(sharpe) + (penalty_weight * concentration_penalty)

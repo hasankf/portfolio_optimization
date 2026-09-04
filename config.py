@@ -6,7 +6,7 @@ def get_config():
         "batch_size": 32,
         "num_epochs": 20,
         "lr": 1e-4,
-        "weight_decay": 1e-5,    # Required by your new train.py
+        "weight_decay": 1e-3,    # Required by your new train.py
 
         # Data split (Time-based)
         "train_split": 0.8,      # Required by your new train.py
@@ -22,10 +22,10 @@ def get_config():
         "num_assets": 1,        
 
         # Model
-        "d_model": 64,         
+        "d_model": 32,         
         "n_heads": 4,
         "num_layers": 2,
-        "dropout": 0.3,
+        "dropout": 0.4,
 
         # Output
         "output_dim": 1,        
