@@ -5,3 +5,4 @@ runs/
 venv/
 .env
 weights/*.pt
+*.key
